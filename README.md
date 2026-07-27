@@ -39,8 +39,8 @@ Contains the Jupyter Notebooks detailing the data preprocessing, model training,
 > ![AI Core Training Analysis](https://i.imgur.com/9SGQE3a.png)
 
 ### 🌐 `web-app/`
-A responsive Web Application built with **Flask** (Python, HTML, CSS, JavaScript). It allows farmers to upload images of weeds for instant diagnosis and provides an informational library about these specific species.
-> ![Web App Interface](https://i.imgur.com/msFoecY.jpeg)
+A responsive Web Application built with **Flask** (Python, HTML, CSS, JavaScript) and **integrated with the trained `.h5` model**. It allows farmers to upload images of weeds for instant diagnosis and provides an informational library about these specific species.
+> ![Web App Interface](https://i.imgur.com/LjlS4jU.jpeg)
 
 ### 📱 `mobile-app/`
 A cross-platform smartphone application developed using **Flutter** and **Java**. It integrates the `.tflite` model, enabling users to capture a photo directly from their camera or upload from the gallery for real-time edge AI classification.
